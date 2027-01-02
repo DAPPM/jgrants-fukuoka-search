@@ -12,7 +12,7 @@
     "inquiry_url": "https://www.pref.fukuoka.lg.jp/",
     "type": "県",
     "source": "福岡県",
-    "scraped_at": "2027-01-01T04:42:47.081672"
+    "scraped_at": "2027-01-02T04:08:05.063283"
   },
   {
     "id": "fukuoka-city-001",
@@ -27,7 +27,7 @@
     "inquiry_url": "https://www.city.fukuoka.lg.jp/",
     "type": "市",
     "source": "福岡市",
-    "scraped_at": "2027-01-01T04:42:47.081682"
+    "scraped_at": "2027-01-02T04:08:05.063291"
   },
   {
     "id": "fukuoka-city-002",
@@ -42,7 +42,7 @@
     "inquiry_url": "https://www.city.fukuoka.lg.jp/",
     "type": "市",
     "source": "福岡市",
-    "scraped_at": "2027-01-01T04:42:47.081683"
+    "scraped_at": "2027-01-02T04:08:05.063293"
   },
   {
     "id": "fukuoka-city-003",
@@ -57,7 +57,7 @@
     "inquiry_url": "https://www.city.fukuoka.lg.jp/",
     "type": "市",
     "source": "福岡市",
-    "scraped_at": "2027-01-01T04:42:47.081684"
+    "scraped_at": "2027-01-02T04:08:05.063294"
   },
   {
     "id": "fukuoka-pref-002",
@@ -72,6 +72,6 @@
     "inquiry_url": "https://www.pref.fukuoka.lg.jp/",
     "type": "県",
     "source": "福岡県",
-    "scraped_at": "2027-01-01T04:42:47.081685"
+    "scraped_at": "2027-01-02T04:08:05.063295"
   }
 ]
